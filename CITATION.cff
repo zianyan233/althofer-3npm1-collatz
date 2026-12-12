@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these Lean 4 formalizations, please cite this work."
+title: "Lean 4 Structural Reductions and Drift Obstructions for Althöfer's 3n±1 Game and Stochastic ± Collatz Variant"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+repository-code: "https://github.com/zianyan233/althofer-3npm1-collatz"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-12"
