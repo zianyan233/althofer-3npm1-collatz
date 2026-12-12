@@ -1,6 +1,6 @@
 # Lean 4 Structural Reductions and Drift Obstructions for Althöfer's 3n±1 Game and Stochastic ± Collatz Variant
 
-![Zenodo DOI pending](https://img.shields.io/badge/Zenodo-DOI%20pending-lightgrey)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120759.svg)](https://doi.org/10.5281/zenodo.25120759)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.33.1-4B5563)](https://lean-lang.org/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--0915--1481-A6CE39)](https://orcid.org/0009-0002-0915-1481)
